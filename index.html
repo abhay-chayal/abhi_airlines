@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhi Airlines — Car and driver in Sri Ganganagar</title>
+<meta name="claude:search" content="A one-page website for a local car and driver hire business in Sri Ganganagar, Rajasthan, with a real 7-seater Ertiga. Visitors spin through photos of the car, check sample fares and popular routes, and fill a boarding-pass style booking form that opens WhatsApp. Maroon and marigold design with a Hindi and English switch, like a taxi or cab booking site.">
+<meta name="description" content="Book a clean 7-seater Ertiga with a local driver in Sri Ganganagar and Hanumangarh. Local rides, outstation trips to Jaipur, Delhi, Chandigarh, Amritsar and Bikaner, weddings and temple trips. Fare fixed before you travel. Book on WhatsApp.">
+<meta name="theme-color" content="#7d1626">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TaxiService","name":"Abhi Airlines","description":"Car and driver hire in Sri Ganganagar: local rides, outstation trips, weddings and temple trips in a 7-seater Ertiga.","telephone":"+91-7689805378","areaServed":["Sri Ganganagar","Hanumangarh","Suratgarh","Abohar","Bikaner"],"address":{"@type":"PostalAddress","addressLocality":"Sri Ganganagar","addressRegion":"Rajasthan","addressCountry":"IN"}}
+</script>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fffdf9,#140c0e);
+--ink:light-dark(#22161a,#f6ede7);
+--mute:light-dark(#6b5a5e,#bba9ab);
+--sand:light-dark(#f6ecdd,#21141a);
+--card:light-dark(#ffffff,#1c1115);
+--line:light-dark(#eadccb,#3a2a2f);
+--maroon:#7d1626;--maroon-d:#5a0f1b;
+--band:light-dark(#7d1626,#3e0c16);
+--band-d:light-dark(#5a0f1b,#2a070e);
+--gold:#f2a516;--gold-ink:#2a1a00;
+--wa:#1f7a4a;
+--r:18px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand b,.btn,.pass,.price b{font-family:Poppins,Mukta,system-ui,sans-serif}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:600}
+h3{font-size:20px;line-height:1.25}
+p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(64px,9vw,112px) 0}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:62ch;margin-top:14px}
+.kicker{display:inline-flex;gap:8px;align-items:center;font-weight:700;color:var(--maroon);font-size:15px;margin-bottom:12px}
+:root[data-theme=dark] .kicker{color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .kicker{color:var(--gold)}}
+.kicker:before{content:"";width:22px;height:3px;border-radius:3px;background:var(--gold)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:0;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn svg{width:20px;height:20px;flex:none}
+.gold{background:var(--gold);color:var(--gold-ink);box-shadow:0 8px 24px -10px rgba(242,165,22,.8)}
+.wa{background:var(--wa);color:#fff;box-shadow:0 8px 24px -10px rgba(31,122,74,.8)}
+.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.dark{background:var(--maroon);color:#fff}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;height:70px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand svg{width:42px;height:42px;flex:none}
+.brand b{display:block;font-size:19px;line-height:1.1;font-weight:700}
+.brand small{display:block;font-size:13px;color:var(--mute);line-height:1.2}
+.links{display:flex;gap:4px}
+.links a{white-space:nowrap;text-decoration:none;font-weight:500;padding:10px 12px;border-radius:10px;font-size:16px}
+.links a:hover{background:var(--sand)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--card)}
+.lang button{border:0;background:none;color:inherit;font:600 14px Mukta,sans-serif;min-height:38px;min-width:44px;padding:0 12px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--maroon);color:#fff}
+.nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:1120px){.links{display:none}}
+.menu-btn{display:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer;place-items:center;flex:none}
+.menu-btn svg{width:24px;height:24px}
+@media(max-width:1120px){.menu-btn{display:grid}}
+.mnav{border-top:1px solid var(--line);padding:10px clamp(16px,4vw,40px) 18px;display:grid;gap:2px;background:var(--bg)}
+.mnav[hidden]{display:none}
+.mnav a:not(.btn){text-decoration:none;font-weight:500;font-size:18px;padding:12px 8px;border-radius:10px}
+.mnav a:not(.btn):hover{background:var(--sand)}
+.mnav .btn{margin-top:8px}
+@media(min-width:1121px){.mnav{display:none!important}}
+.btn{white-space:nowrap}
+@media(max-width:600px){.nav .call{display:none}.nav{gap:10px}.brand b{font-size:17px;white-space:nowrap}.brand small{font-size:12px;white-space:nowrap}}
+@media(max-width:400px){.brand small{display:none}}
+
+/* hero */
+.hero{background:var(--band);color:#fff;padding:0;position:relative;overflow:hidden}
+.shot{padding-bottom:8px}
+.stage{margin-bottom:6%}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 40%;height:90%;background:radial-gradient(closest-side,rgba(242,165,22,.28),transparent);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(40px,6vw,80px);position:relative}
+.status{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 14px 6px 10px;border-radius:999px;font-size:15px;margin-bottom:22px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(242,165,22,.25)}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(61,220,132,0)}}
+.hero h1{font-size:clamp(32px,4.4vw,54px);font-weight:700}
+@media(max-width:600px){.hero h1{font-size:32px}h2{font-size:27px}}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lead{color:rgba(255,255,255,.82);font-size:clamp(17px,1.7vw,20px)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:38px;padding-top:26px;border-top:1px solid rgba(255,255,255,.16)}
+.trust div{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.35;color:rgba(255,255,255,.9)}
+.trust svg{width:26px;height:26px;flex:none;color:var(--gold)}
+.trust b{display:block;color:#fff;font-size:16px}
+.shot{position:relative;justify-self:end;width:min(100%,540px)}
+.hero-car{position:relative;padding:6% 4% 10%}
+.hero-car img{position:relative;width:100%;height:auto;filter:drop-shadow(0 24px 28px rgba(0,0,0,.35))}
+.floor{position:absolute;left:6%;right:6%;bottom:6%;height:14%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.55),rgba(0,0,0,.18) 60%,transparent);filter:blur(4px)}
+.stage{position:relative;aspect-ratio:1/1;perspective:1100px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.stage.drag{cursor:grabbing}
+.glow{position:absolute;inset:-6%;background:radial-gradient(closest-side at 50% 52%,rgba(255,232,190,.42),rgba(255,214,150,.12) 55%,transparent 80%);pointer-events:none}
+.plat{position:absolute;left:0;right:0;bottom:-16%;aspect-ratio:1;transform:rotateX(77deg);transform-style:preserve-3d;pointer-events:none}
+.plate{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.16) 0 18%,transparent 18.5%),repeating-radial-gradient(circle,transparent 0 9.6%,rgba(255,255,255,.07) 9.8% 10%),repeating-conic-gradient(rgba(255,255,255,.09) 0 1.5deg,transparent 1.5deg 22.5deg),radial-gradient(circle,#4a0d18 0,#2a0710 68%,#1b040a 100%);box-shadow:0 0 0 5px rgba(242,165,22,.85),0 0 0 9px rgba(242,165,22,.18),0 0 90px 20px rgba(242,165,22,.25)}
+.shade{position:absolute;left:18%;right:18%;bottom:14%;height:9%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.6),transparent);filter:blur(6px);pointer-events:none}
+.cars{position:absolute;left:-7%;right:-7%;bottom:13%;aspect-ratio:1000/760;pointer-events:none}
+.cars img,.cars model-viewer{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .5s ease}
+.cars img.on{opacity:1}
+.cars model-viewer{opacity:1;--poster-color:transparent;background:transparent}
+.drag-hint{position:absolute;left:50%;top:4%;transform:translateX(-50%);display:flex;gap:8px;align-items:center;font-size:14px;color:rgba(255,255,255,.85);background:rgba(0,0,0,.22);padding:6px 14px;border-radius:999px;white-space:nowrap;transition:opacity .4s}
+.drag-hint svg{width:18px;height:18px}
+.stage.used .drag-hint{opacity:0}
+.shot .frame{border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);border:6px solid rgba(255,255,255,.08)}
+.shot .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.ticket{position:relative;z-index:2;margin:-4% auto 0;width:max-content;max-width:100%;background:#fffdf9;color:#22161a;border-radius:16px;padding:12px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;box-shadow:0 20px 40px -16px rgba(0,0,0,.5);font-size:13px}
+.ticket span{color:#7a6a6e}
+.ticket b{font:600 15px Poppins,sans-serif;display:block;color:#22161a}
+.ticket .plate{display:flex;gap:10px;align-items:center;border-left:2px dashed #e6d7c5;padding-left:18px}.ticket .plate span{display:none}
+.plate i{font-style:normal;background:#f7c600;color:#111;font:700 14px Poppins,sans-serif;padding:2px 8px;border-radius:4px;border:1.5px solid #111;letter-spacing:.04em}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.shot{justify-self:center}.trust{grid-template-columns:minmax(0,1fr)}}
+
+/* strip */
+.strip{background:var(--gold);color:var(--gold-ink);padding:18px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:space-between;font:600 16px Poppins,sans-serif}
+.strip span{display:inline-flex;gap:8px;align-items:center}
+.strip svg{width:20px;height:20px}
+
+/* car */
+.car .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.spin{position:relative;border-radius:26px;overflow:hidden;background:var(--sand);aspect-ratio:4/5;touch-action:pan-y;cursor:grab;user-select:none}
+.spin.drag{cursor:grabbing}
+.spin img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s;pointer-events:none}
+.spin img.on{opacity:1}
+.spin .hint{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:rgba(20,10,12,.72);color:#fff;padding:8px 16px;border-radius:999px;font-size:14px;display:flex;gap:8px;align-items:center;white-space:nowrap}
+.spin .hint svg{width:18px;height:18px}
+.spin .badge{position:absolute;top:14px;left:14px;background:var(--gold);color:var(--gold-ink);font:600 13px Poppins,sans-serif;padding:6px 12px;border-radius:999px}
+.viewer{display:block;position:relative;width:100%;padding:0;border:0;border-radius:26px;overflow:hidden;background:var(--sand);aspect-ratio:4/5;cursor:zoom-in}
+.viewer img{width:100%;height:100%;object-fit:cover;transition:opacity .25s}
+.viewer .badge{position:absolute;top:14px;left:14px;background:var(--gold);color:var(--gold-ink);font:600 13px Poppins,sans-serif;padding:6px 12px;border-radius:999px}
+.viewer .cap{position:absolute;left:14px;bottom:14px;background:rgba(20,10,12,.72);color:#fff;padding:6px 14px;border-radius:999px;font-size:14px}
+.thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:12px}
+.thumbs button{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;aspect-ratio:1;cursor:pointer;background:var(--sand)}
+.thumbs button[aria-pressed=true]{border-color:var(--maroon)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.angles{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.angles button{border:1px solid var(--line);background:var(--card);color:inherit;font:500 14px Mukta,sans-serif;min-height:44px;padding:0 14px;border-radius:999px;cursor:pointer}
+.angles button[aria-pressed=true]{background:var(--maroon);border-color:var(--maroon);color:#fff}
+.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:28px 0}
+.spec{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:center}
+.spec svg{width:30px;height:30px;color:var(--maroon);flex:none}
+:root[data-theme=dark] .spec svg{color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .spec svg{color:var(--gold)}}
+.spec b{display:block;font:600 17px Poppins,sans-serif;line-height:1.2}
+.spec span{font-size:14px;color:var(--mute)}
+.ticks{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}
+.ticks li{display:flex;gap:10px;align-items:flex-start}
+.ticks svg{width:22px;height:22px;flex:none;color:var(--wa);margin-top:2px}
+@media(max-width:860px){.car .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* gallery */
+.gal{padding-top:0}
+.gal-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:20px}
+.gal-head h3{font-size:22px}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer;display:grid;place-items:center}
+.arrows svg{width:20px;height:20px}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,520px);max-height:92vh}
+dialog::backdrop{background:rgba(10,5,6,.86)}
+dialog img{max-height:86vh;border-radius:18px;margin:0 auto}
+dialog .x{position:fixed;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#111;font-size:26px;cursor:pointer}
+
+/* services */
+.svc{background:var(--bg)}
+#routes,#how{background:var(--sand)}
+#routes .tabs{background:var(--card)}
+.tabs button[aria-pressed=true]{background:var(--maroon)!important;color:#fff}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+.tile{background:var(--card);border-radius:var(--r);padding:26px;border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.tile .ic{width:54px;height:54px;border-radius:16px;background:var(--maroon);color:var(--gold);display:grid;place-items:center;margin-bottom:6px}
+.tile .ic svg{width:28px;height:28px}
+.tile p{color:var(--mute);font-size:16px;flex:1}
+.price{display:flex;align-items:baseline;gap:6px;border-top:1px dashed var(--line);padding-top:14px;margin-top:4px;font-size:14px;color:var(--mute)}
+.price b{font-size:22px;color:var(--ink)}
+.grid4~.note{}@media(max-width:1060px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.grid4{grid-template-columns:minmax(0,1fr)}}
+.note{font-size:14px;color:var(--mute);margin-top:22px}
+
+/* routes */
+.routes-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:end}
+.tabs{display:flex;gap:6px;background:var(--sand);padding:5px;border-radius:999px}
+.tabs button{border:0;background:none;color:inherit;font:600 15px Mukta,sans-serif;min-height:42px;padding:0 18px;border-radius:999px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--card);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.rlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px;margin-top:34px}
+.route{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;text-decoration:none;transition:border-color .15s,transform .15s}
+.route:hover{border-color:var(--gold);transform:translateY(-2px)}
+.route h3{font-size:18px}
+.route .meta{font-size:14px;color:var(--mute);grid-column:1}
+.route .fare{grid-row:1/3;grid-column:2;text-align:right;font:600 19px Poppins,sans-serif}
+.route .fare small{display:block;font:400 12px Mukta,sans-serif;color:var(--mute)}
+.bar{grid-column:1/-1;height:6px;border-radius:6px;background:var(--sand);margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--maroon),var(--gold));border-radius:6px}
+
+/* why */
+.why{background:var(--bg)}
+.why .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.vs{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 20px 50px -30px rgba(60,10,20,.35)}
+.vs-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line)}
+.vs-row:first-child{border-top:0;font:600 15px Poppins,sans-serif}
+.vs-row>div{padding:16px 20px;display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.4}
+.vs-row>div:first-child{color:var(--mute)}
+.vs-row>div:last-child{background:rgba(242,165,22,.1);font-weight:500}
+.vs-row:first-child>div:first-child{background:var(--sand);color:var(--ink)}
+.vs-row:first-child>div:last-child{background:var(--maroon);color:#fff}
+.vs svg{width:20px;height:20px;flex:none;margin-top:2px}
+.no{color:#b23a2a}.yes{color:var(--wa)}
+@media(max-width:860px){.why .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px;counter-reset:s}
+.step{position:relative;padding:28px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.step .n{width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--gold-ink);display:grid;place-items:center;font:700 19px Poppins,sans-serif;margin-bottom:16px}
+.step p{color:var(--mute);margin-top:8px;font-size:16px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* book */
+.book{background:var(--band-d);color:#fff}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:start}
+.book .lead{color:rgba(255,255,255,.78)}
+.book .kicker{color:var(--gold)!important}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+label{font-size:14px;font-weight:500;color:rgba(255,255,255,.85)}
+input,select,textarea{font:16px Mukta,sans-serif;min-height:50px;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;width:100%}
+select option{color:#111}
+textarea{min-height:84px;resize:vertical}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.45)}
+input[type=date],input[type=time]{color-scheme:dark}
+.err{grid-column:1/-1;color:#ffcf7a;font-size:15px;min-height:1em}
+.send{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.send small{color:rgba(255,255,255,.7);font-size:14px}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.book .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.pass{position:sticky;top:96px;background:#fffdf9;color:#22161a;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
+.pass-top{background:var(--gold);color:var(--gold-ink);padding:16px 22px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:14px}
+.pass-top b{font-size:17px}
+.pass-mid{padding:22px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px}
+.pass-mid .code{font:700 clamp(30px,4vw,40px) Poppins,sans-serif;line-height:1}
+.pass-mid .city{font:400 14px Mukta,sans-serif;color:#7a6a6e;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pass-mid .to{text-align:right}
+.pass-mid svg{width:42px;height:42px;color:var(--maroon)}
+.pass-cut{position:relative;border-top:2px dashed #e6d7c5;margin:0 22px}
+.pass-cut:before,.pass-cut:after{content:"";position:absolute;top:-14px;width:26px;height:26px;border-radius:50%;background:var(--band-d)}
+.pass-cut:before{left:-36px}.pass-cut:after{right:-36px}
+.pass-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 12px;padding:20px 22px 24px;font:400 13px Mukta,sans-serif;color:#7a6a6e}
+.pass-grid b{display:block;font:600 15px Poppins,sans-serif;color:#22161a;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pass-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px;background:#f6ecdd;font:400 13px Mukta,sans-serif;color:#7a6a6e}
+.barcode{height:36px;flex:1;max-width:180px;background:repeating-linear-gradient(90deg,#22161a 0 2px,transparent 2px 4px,#22161a 4px 7px,transparent 7px 9px,#22161a 9px 10px,transparent 10px 13px)}
+@media(max-width:900px){.pass{position:static}}
+
+/* meet */
+:root[data-theme=dark] :is(.facts b,.sign){color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) :is(.facts b,.sign){color:var(--gold)}}
+.meet{background:var(--sand)}
+.meet .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ph{aspect-ratio:4/5;border-radius:26px;background:linear-gradient(160deg,var(--maroon),var(--maroon-d));display:grid;place-items:center;align-content:center;gap:10px;color:#fff;text-align:center;max-width:420px;border:6px solid var(--card);box-shadow:0 30px 60px -30px rgba(60,10,20,.5)}
+.ph span{font:700 110px/1 Poppins,sans-serif;color:var(--gold)}
+.ph small{font-size:14px;color:rgba(255,255,255,.75)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0 20px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.facts b{display:block;font:600 24px/1.2 Poppins,sans-serif;color:var(--maroon)}
+.facts span{font-size:14px;color:var(--mute)}
+.sign{font:600 22px Poppins,sans-serif;color:var(--maroon)}
+@media(max-width:860px){.meet .wrap{grid-template-columns:minmax(0,1fr)}.ph{max-width:300px}}
+@media(max-width:520px){.facts{grid-template-columns:minmax(0,1fr)}}
+/* reviews + faq */
+.rev{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.empty{border:2px dashed var(--line);border-radius:22px;padding:30px;display:grid;gap:14px;background:var(--sand)}
+.stars{display:flex;gap:4px;color:var(--gold)}
+.stars svg{width:28px;height:28px}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:16px 0;font:600 17px Poppins,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:26px;color:var(--maroon);transition:transform .2s;line-height:1}
+details[open] summary:after{transform:rotate(45deg)}
+details p{padding:0 0 18px;color:var(--mute)}
+@media(max-width:860px){.rev{grid-template-columns:minmax(0,1fr)}}
+
+/* footer */
+footer{background:#120a0c;color:#e9dcd6;padding:64px 0 120px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:36px}
+footer h4{font:600 15px Poppins,sans-serif;color:#fff;margin:0 0 14px}
+footer p,footer li{font-size:15px;color:#bfaeaa}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--gold)}
+.areas{display:flex;flex-wrap:wrap;gap:8px}
+.areas span{border:1px solid #3a2a2f;border-radius:999px;padding:4px 12px;font-size:14px;color:#d8c8c3}
+.legal{border-top:1px solid #2a1c20;margin-top:44px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:#8f7d7a}
+@media(max-width:860px){.fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:520px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* phone bar */
+.pbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.pbar .btn{min-height:50px;padding:0 8px;font-size:15px;gap:6px}
+@media(max-width:760px){.pbar{display:grid}}
+.hi-on body{font-size:18px}
+.hi-on h1,.hi-on h2,.hi-on h3{line-height:1.32;letter-spacing:0}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Abhi Airlines home">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#7d1626"/><path d="M8 30c8-1 18-6 32-18-4 9-11 17-20 20l-3 7-3-6-6-3z" fill="#f2a516"/><path d="M10 38h28" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 4"/></svg>
+      <span><b data-hi="अभी एयरलाइन्स">Abhi Airlines</b><small data-hi="गाड़ी और ड्राइवर · श्री गंगानगर">Car &amp; driver · Sri Ganganagar</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#car" data-hi="गाड़ी">The car</a>
+      <a href="#abhi" data-hi="अभी जी से मिलें">Meet Abhi</a>
+      <a href="#services" data-hi="सेवाएँ">Services</a>
+      <a href="#routes" data-hi="रूट और किराया">Routes &amp; fares</a>
+      <a href="#how" data-hi="कैसे बुक करें">How it works</a>
+      <a href="#faq" data-hi="सवाल">FAQ</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="l-en" aria-pressed="true">EN</button>
+      <button id="l-hi" aria-pressed="false">हिं</button>
+    </div>
+    <a class="btn gold call" href="#book" data-hi="अभी बुक करें">Book now</a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Menu" hidden>
+    <a href="#car" data-hi="गाड़ी">The car</a>
+    <a href="#abhi" data-hi="अभी जी से मिलें">Meet Abhi</a>
+    <a href="#services" data-hi="सेवाएँ">Services</a>
+    <a href="#routes" data-hi="रूट और किराया">Routes &amp; fares</a>
+    <a href="#how" data-hi="कैसे बुक करें">How it works</a>
+    <a href="#faq" data-hi="सवाल">FAQ</a>
+    <a class="btn gold" href="#book" data-hi="अभी बुक करें">Book now</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="status"><span class="dot"></span><span data-hi="आज के लिए या पहले से बुकिंग">Book for today or in advance</span></div>
+      <h1 data-hi="गाड़ी चाहिए? <em>अभी।</em> श्री गंगानगर की अपनी गाड़ी और ड्राइवर।">Need a car? <em>Abhi.</em> Sri Ganganagar's own car and driver.</h1>
+      <p class="lead" data-hi="साफ़-सुथरी 7-सीटर अर्टिगा, हर रास्ता जानने वाला लोकल ड्राइवर, और सफ़र से पहले तय किराया। कोई ऐप नहीं, कोई कॉल सेंटर नहीं — सीधे मालिक से बात।">A spotless 7‑seater Ertiga, a local driver who knows every road from Ganganagar to Jaipur, and a fare fixed before you leave. No app, no call centre — you talk straight to the owner.</p>
+      <div class="ctas">
+        <a class="btn wa" id="wa-hero" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg><span data-hi="WhatsApp पर बुक करें">Book on WhatsApp</span></a>
+        <a class="btn ghost" href="tel:+917689805378"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><span data-hi="कॉल करें">Call</span> 76898 05378</span></a>
+      </div>
+      <div class="trust">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span><b data-hi="पीली नंबर प्लेट">Yellow‑plate taxi</b><span data-hi="कमर्शियल रजिस्टर्ड, पूरी तरह क़ानूनी">Commercially registered and legal</span></span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M14.5 9h-4a1.5 1.5 0 0 0 0 3h3a1.5 1.5 0 0 1 0 3h-4M12 7v2m0 6v2"/></svg><span><b data-hi="तय किराया">Fare fixed upfront</b><span data-hi="टोल-पार्किंग सब पहले बताया जाता है">Tolls and extras told before the trip</span></span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><b data-hi="लोकल ड्राइवर">Local driver</b><span data-hi="हिंदी, पंजाबी, राजस्थानी">Speaks Hindi, Punjabi, Rajasthani</span></span></div>
+      </div>
+    </div>
+    <div class="shot">
+      <div class="hero-car">
+        <div class="glow"></div>
+        <div class="floor"></div>
+        <img src="assets/img/hero-car.webp" alt="Abhi's white Maruti Suzuki Ertiga, number plate RJ13 TA 3239" width="788" height="776" fetchpriority="high">
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-label="Highlights">
+  <div class="wrap">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg><span data-hi="24×7 बुकिंग">Bookings 24×7</span></span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg><span data-hi="घर से पिकअप">Doorstep pickup</span></span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg><span data-hi="राजस्थान, पंजाब, हरियाणा, दिल्ली">Rajasthan · Punjab · Haryana · Delhi</span></span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg><span data-hi="कैश या UPI">Cash or UPI</span></span>
+  </div>
+</div>
+
+<section class="car" id="car">
+  <div class="wrap">
+    <div>
+      <button class="viewer" id="viewer" type="button" aria-label="Open photo full size"><img id="v-img" src="assets/img/car-2.webp" alt="Abhi's Ertiga RJ13 TA 3239" width="900" height="1600"><span class="badge" data-hi="असली गाड़ी की असली फ़ोटो">Real photos of this car</span><span class="cap" id="v-cap"></span></button>
+      <div class="thumbs" id="angles" role="group" aria-label="Choose a photo"></div>
+    </div>
+    <div>
+      <div class="kicker" data-hi="आपकी गाड़ी">Your ride</div>
+      <h2 data-hi="मारुति सुज़ुकी अर्टिगा — पूरे परिवार की आरामदायक सवारी">Maruti Suzuki Ertiga — room for the whole family</h2>
+      <p class="lead" data-hi="जो गाड़ी फ़ोटो में दिखती है, वही आपके दरवाज़े पर आती है। हर सफ़र से पहले साफ़, AC चालू, और सामान के लिए पूरी जगह।">The car in these photos is the car that comes to your door. Cleaned before every trip, AC cooling, and space for luggage on long drives.</p>
+      <div class="specs">
+        <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="7" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 4a3 3 0 0 1 0 6M21 20c0-2.6-1.6-4.8-4-5.6"/></svg><div><b data-hi="7 सीटें">7 seats</b><span data-hi="6 सवारी + ड्राइवर">6 passengers + driver</span></div></div>
+        <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"/></svg><div><b data-hi="फ़ुल AC">Full AC</b><span data-hi="राजस्थान की गर्मी के लिए">Built for desert summers</span></div></div>
+        <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 22V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v17M3 22h11M6 8h5M14 10h2a2 2 0 0 1 2 2v4a1.5 1.5 0 0 0 3 0V8l-3-3"/></svg><div><b>CNG</b><span data-hi="कम किराया, साफ़ ईंधन">Lower fares, cleaner fuel</span></div></div>
+        <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="7" width="14" height="13" rx="2"/><path d="M9 7V4h6v3M9 11v5M15 11v5"/></svg><div><b data-hi="सामान की जगह">Luggage space</b><span data-hi="बैग, शादी का सामान">Bags, wedding shopping</span></div></div>
+      </div>
+      <ul class="ticks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span data-hi="पीली प्लेट कमर्शियल टैक्सी — RJ13 TA 3239">Yellow‑plate commercial taxi — RJ13 TA 3239</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span data-hi="नई जनरेशन मॉडल, प्रोजेक्टर हेडलैंप, रियर पार्किंग सेंसर">New‑generation model with projector headlamps and rear parking sensors</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg><span data-hi="बुज़ुर्गों और बच्चों के लिए आसान चढ़ना-उतरना">Easy step‑in for elders and children</span></li>
+      </ul>
+      <a class="btn dark" href="#book" data-hi="यह गाड़ी बुक करें">Book this car</a>
+    </div>
+  </div>
+</section>
+
+
+<dialog id="lb"><button class="x" id="lb-x" aria-label="Close">×</button><img id="lb-img" alt=""></dialog>
+
+<section class="meet" id="abhi">
+  <div class="wrap">
+    <div class="portrait">
+      <div class="ph" role="img" aria-label="Photo of Abhi coming soon"><span>A</span><small data-hi="अभी जी की फ़ोटो यहाँ">Abhi's photo goes here</small></div>
+    </div>
+    <div>
+      <div class="kicker" data-hi="मालिक से मिलें">Meet the owner</div>
+      <h2 data-hi="नमस्ते, मैं अभी हूँ।">Namaste, I'm Abhi.</h2>
+      <p class="lead" data-hi="हर बुकिंग सीधे मेरे पास आती है। सफ़र से पहले गाड़ी मैं ख़ुद चेक करता हूँ, किराया पहले बताता हूँ, और रास्ते में कुछ भी बदले तो फ़ोन मैं ख़ुद उठाता हूँ।">Every booking comes straight to me. I check the car myself before each trip, tell you the full fare upfront, and if anything changes on the road, I'm the one who picks up the phone.</p>
+      <div class="facts">
+        <div><b>__</b><span data-hi="साल का अनुभव">years on the road</span></div>
+        <div><b>__</b><span data-hi="सफ़र पूरे">trips completed</span></div>
+        <div><b data-hi="हिंदी · पंजाबी">Hindi · Punjabi</b><span data-hi="भाषाएँ">languages</span></div>
+      </div>
+      <p class="sign">— Abhi</p>
+      <p class="note" data-hi="नमूना: अभी जी की फ़ोटो, कहानी और आँकड़े आने बाक़ी हैं।">Placeholder: Abhi's photo, story and numbers still to come.</p>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <div class="kicker" data-hi="सेवाएँ">Services</div>
+    <h2 data-hi="शहर में छोटा काम हो या दिल्ली तक का सफ़र">From a quick city errand to a drive to Delhi</h2>
+    <p class="lead" data-hi="हर सफ़र के लिए एक ही भरोसेमंद गाड़ी और ड्राइवर। किराया हमेशा पहले तय।">One trusted car and driver for every kind of trip. The fare is always agreed before you start.</p>
+    <div class="grid4" id="svc"></div>
+    <p class="note" data-hi="ये नमूना किराया है — अंतिम किराया अभी जी फ़ोन पर पक्का करेंगे।">Sample fares shown — Abhi confirms the final fare on call.</p>
+  </div>
+</section>
+
+<section id="routes">
+  <div class="wrap">
+    <div class="routes-head">
+      <div>
+        <div class="kicker" data-hi="लोकप्रिय रूट">Popular routes</div>
+        <h2 data-hi="श्री गंगानगर से कहाँ जाना है?">Where from Sri Ganganagar?</h2>
+      </div>
+      <div class="tabs" role="group" aria-label="Route type">
+        <button id="t-city" aria-pressed="true" data-hi="शहर">Cities</button>
+        <button id="t-dham" aria-pressed="false" data-hi="तीर्थ यात्रा">Temple trips</button>
+        <button id="t-near" aria-pressed="false" data-hi="नज़दीक">Nearby</button>
+      </div>
+    </div>
+    <div class="rlist" id="rlist"></div>
+    <p class="note" data-hi="दूरी और समय लगभग हैं। अनुमानित किराया आना-जाना, ₹13/किमी नमूना दर पर; टोल अलग।">Distances and drive times are approximate. Estimates are round trip at a sample ₹13/km; tolls extra. Tap a route to ask on WhatsApp.</p>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div>
+      <div class="kicker" data-hi="सीधे मालिक से">Book direct</div>
+      <h2 data-hi="बड़ी ऐप्स शहर का पेज बनाती हैं। हम यहीं रहते हैं।">Big apps make a page for your city. We live here.</h2>
+      <p class="lead" data-hi="श्री गंगानगर के लिए ज़्यादातर बुकिंग साइटें दूसरे शहरों के एजेंट को काम दे देती हैं। यहाँ आप जानते हैं कि गाड़ी कौन सी है और चलाएगा कौन।">Most booking sites for Sri Ganganagar pass your trip to a partner you never meet. Here you know exactly which car comes and who is driving it.</p>
+    </div>
+    <div class="vs" id="vs"></div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="kicker" data-hi="कैसे बुक करें">How it works</div>
+    <h2 data-hi="तीन क़दम, कोई ऐप नहीं">Three steps. No app to install.</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3 data-hi="सफ़र भेजें">Send your trip</h3><p data-hi="नीचे फ़ॉर्म भरें या सीधे WhatsApp करें — कहाँ से, कहाँ तक, कब।">Fill the form below or WhatsApp directly — from where, to where, and when.</p></div>
+      <div class="step"><div class="n">2</div><h3 data-hi="किराया पक्का">Get a fixed fare</h3><p data-hi="अभी जी कॉल करके पूरा किराया बताएँगे — टोल, पार्किंग सब मिलाकर।">Abhi calls back with the full fare — tolls, parking and night charges included.</p></div>
+      <div class="step"><div class="n">3</div><h3 data-hi="गाड़ी दरवाज़े पर">Car at your door</h3><p data-hi="तय समय पर गाड़ी आपके घर। ड्राइवर का नाम और नंबर पहले ही मिल जाएगा।">The car arrives on time. You get the driver's name and number beforehand.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div>
+      <div class="kicker" data-hi="बुकिंग">Booking</div>
+      <h2 data-hi="अपना बोर्डिंग पास बनाइए">Make your boarding pass</h2>
+      <p class="lead" data-hi="सड़क की एयरलाइन में आपका स्वागत है। फ़ॉर्म भरें — आपका पास WhatsApp पर सीधे अभी जी के पास जाएगा।">Welcome aboard the airline of the road. Fill in your trip and your pass goes straight to Abhi on WhatsApp.</p>
+      <form id="bf" novalidate>
+        <div class="f"><label for="b-name" data-hi="आपका नाम">Your name</label><input id="b-name" autocomplete="name" placeholder="Ramesh Kumar" data-hi-ph="रमेश कुमार" required></div>
+        <div class="f"><label for="b-phone" data-hi="मोबाइल नंबर">Mobile number</label><input id="b-phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="98xxxxxxxx" required></div>
+        <div class="f"><label for="b-from" data-hi="कहाँ से">From</label><input id="b-from" value="Sri Ganganagar" required></div>
+        <div class="f"><label for="b-to" data-hi="कहाँ तक">To</label><input id="b-to" list="cities" placeholder="Jaipur" data-hi-ph="जयपुर" required></div>
+        <div class="f"><label for="b-date" data-hi="तारीख़">Date</label><input id="b-date" type="date" required></div>
+        <div class="f"><label for="b-time" data-hi="समय">Pickup time</label><input id="b-time" type="time" value="07:00"></div>
+        <div class="f"><label for="b-type" data-hi="सफ़र का प्रकार">Trip type</label>
+          <select id="b-type">
+            <option value="Outstation round trip" data-hi="बाहर — आना-जाना">Outstation round trip</option>
+            <option value="One-way drop" data-hi="एक तरफ़ा ड्रॉप">One‑way drop</option>
+            <option value="Local (8 hrs)" data-hi="शहर में (8 घंटे)">Local (8 hrs)</option>
+            <option value="Wedding / event" data-hi="शादी / समारोह">Wedding / event</option>
+            <option value="Temple trip" data-hi="तीर्थ यात्रा">Temple trip</option>
+            <option value="Station / airport" data-hi="स्टेशन / एयरपोर्ट">Station / airport</option>
+          </select></div>
+        <div class="f"><label for="b-pax" data-hi="सवारी">Passengers</label>
+          <select id="b-pax"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option></select></div>
+        <div class="f full"><label for="b-note" data-hi="कुछ और? (वैकल्पिक)">Anything else? (optional)</label><textarea id="b-note" placeholder="Return on Sunday evening, 3 big bags" data-hi-ph="रविवार शाम वापसी, 3 बड़े बैग"></textarea></div>
+        <p class="err" id="b-err" role="alert"></p>
+        <div class="send">
+          <a class="btn wa" id="b-send" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span data-hi="पास WhatsApp पर भेजें">Send pass on WhatsApp</span></a>
+          <small data-hi="या कॉल करें: 76898 05378">or call 76898 05378</small>
+        </div>
+      </form>
+    </div>
+    <aside class="pass" aria-label="Boarding pass preview" aria-live="polite">
+      <div class="pass-top"><b>Abhi Airlines</b><span data-hi="बोर्डिंग पास">Boarding pass</span></div>
+      <div class="pass-mid">
+        <div><div class="code" id="p-fc">GNR</div><div class="city" id="p-f">Sri Ganganagar</div></div>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" transform="rotate(90 12 12)"/></svg>
+        <div class="to"><div class="code" id="p-tc">———</div><div class="city" id="p-t" data-hi="कहाँ तक?">Where to?</div></div>
+      </div>
+      <div class="pass-cut"></div>
+      <div class="pass-grid">
+        <div><span data-hi="यात्री">Passenger</span><b id="p-n">—</b></div>
+        <div><span data-hi="तारीख़">Date</span><b id="p-d">—</b></div>
+        <div><span data-hi="समय">Time</span><b id="p-tm">07:00</b></div>
+        <div><span data-hi="गाड़ी">Car</span><b>Ertiga</b></div>
+        <div><span data-hi="सीटें">Seats</span><b id="p-x">4</b></div>
+        <div><span data-hi="गेट">Gate</span><b data-hi="आपका घर">Your door</b></div>
+      </div>
+      <div class="pass-foot"><span id="p-ty">Outstation round trip</span><div class="barcode"></div></div>
+    </aside>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap rev">
+    <div>
+      <div class="kicker" data-hi="रिव्यू">Reviews</div>
+      <h2 data-hi="असली सवारी, असली रिव्यू">Real rides, real reviews</h2>
+      <div class="empty" style="margin-top:28px">
+        <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z"/></svg></div>
+        <h3 data-hi="हमारे साथ सफ़र किया है?">Travelled with us?</h3>
+        <p style="color:var(--mute)" data-hi="हम सिर्फ़ असली ग्राहकों के रिव्यू दिखाते हैं। आपके दो शब्द अगले परिवार को भरोसा देते हैं।">We only show reviews from real customers. Two lines from you help the next family decide.</p>
+        <a class="btn wa" id="wa-review" href="#" target="_blank" rel="noopener" style="justify-self:start" data-hi="रिव्यू भेजें">Share your review</a>
+      </div>
+    </div>
+    <div>
+      <div class="kicker" data-hi="सवाल-जवाब">Questions</div>
+      <h2 data-hi="अक्सर पूछे जाने वाले सवाल">Before you book</h2>
+      <div style="margin-top:20px" id="faqs"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="#top" style="color:#fff;margin-bottom:14px">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#7d1626"/><path d="M8 30c8-1 18-6 32-18-4 9-11 17-20 20l-3 7-3-6-6-3z" fill="#f2a516"/><path d="M10 38h28" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 4"/></svg>
+          <span><b>Abhi Airlines</b><small style="color:#bfaeaa" data-hi="सड़क की एयरलाइन">The airline of the road</small></span>
+        </a>
+        <p data-hi="श्री गंगानगर की लोकल गाड़ी और ड्राइवर सेवा। शहर, बाहर, शादी और तीर्थ यात्रा — एक भरोसेमंद नाम।">A local car and driver service from Sri Ganganagar. City rides, outstation, weddings and temple trips — one name you can trust.</p>
+      </div>
+      <div>
+        <h4 data-hi="संपर्क">Contact</h4>
+        <ul>
+          <li><a href="tel:+917689805378">Call 76898 05378</a></li>
+          <li><a id="wa-foot" href="#" target="_blank" rel="noopener">WhatsApp: 76898 05378</a></li>
+          <li data-hi="श्री गंगानगर, राजस्थान">Sri Ganganagar, Rajasthan</li>
+          <li data-hi="24×7 बुकिंग">Bookings 24×7</li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-hi="सेवाएँ">Services</h4>
+        <ul>
+          <li><a href="#services" data-hi="शहर में सवारी">Local rides</a></li>
+          <li><a href="#routes" data-hi="बाहर का सफ़र">Outstation trips</a></li>
+          <li><a href="#services" data-hi="शादी की गाड़ी">Wedding car</a></li>
+          <li><a href="#routes" data-hi="तीर्थ यात्रा">Temple trips</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-hi="जहाँ हम जाते हैं">Areas we serve</h4>
+        <div class="areas" id="areas"></div>
+      </div>
+    </div>
+    <div class="legal"><span>© 2026 Abhi Airlines · Sri Ganganagar</span><span data-hi="सड़क परिवहन सेवा। उड़ानें नहीं।">Road travel service. We don't operate flights.</span></div>
+  </div>
+</footer>
+
+<nav class="pbar" aria-label="Quick contact">
+  <a class="btn ghost" href="tel:+917689805378" data-hi="कॉल">Call</a>
+  <a class="btn wa" id="wa-bar" href="#" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn gold" href="#book" data-hi="बुक">Book</a>
+</nav>
+
+<datalist id="cities"><option value="Jaipur"><option value="Delhi"><option value="Chandigarh"><option value="Amritsar"><option value="Bikaner"><option value="Hanumangarh"><option value="Bathinda"><option value="Salasar Balaji"><option value="Khatu Shyam Ji"></datalist>
+
+<script>
+{
+const PHONE = '917689805378'; // business WhatsApp number (with country code)
+const RATE = 13;               // sample ₹/km for estimates
+const wa = t => 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(t);
+let hi = false;
+const T = (en, h) => hi ? h : en;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+
+/* --- data --- */
+const angles = [
+  {img:2, en:'Front right', hi:'आगे दाएँ'},
+  {img:6, en:'Front', hi:'सामने'},
+  {img:7, en:'Front left', hi:'आगे बाएँ'},
+  {img:3, en:'Side', hi:'साइड'},
+  {img:5, en:'Rear', hi:'पीछे'}
+];
+const gallery = [8,2,6,1,7,10,3,5,4,9];
+const services = [
+  {ic:'<path d="M3 13h18M5 13l2-6h10l2 6v5h-3v-2H8v2H5z"/><circle cx="7.5" cy="15.5" r=".5"/><circle cx="16.5" cy="15.5" r=".5"/>', en:['Local city rides','Market, hospital, office, station — 8 hours or 80 km in town.','₹2,200','/ day'], hi:['शहर में सवारी','बाज़ार, अस्पताल, दफ़्तर, स्टेशन — शहर में 8 घंटे या 80 किमी।','₹2,200','/ दिन']},
+  {ic:'<circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7.5a3.5 3.5 0 0 0 0-7h-7a3.5 3.5 0 0 1 0-7H16"/>', en:['Outstation trips','Jaipur, Delhi, Chandigarh, Amritsar, Bikaner — round trip or one‑way drop.','₹13','/ km'], hi:['बाहर का सफ़र','जयपुर, दिल्ली, चंडीगढ़, अमृतसर, बीकानेर — आना-जाना या एक तरफ़ा।','₹13','/ किमी']},
+  {ic:'<path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/>', en:['Weddings & events','Decorated car for the groom, guest pickups, milni and pheras on time.','₹3,500','/ day'], hi:['शादी और समारोह','दूल्हे की सजी गाड़ी, मेहमानों का पिकअप, सब समय पर।','₹3,500','/ दिन']},
+  {ic:'<path d="M12 3 4 9v12h16V9z"/><path d="M9 21v-6h6v6M12 3v3"/>', en:['Temple trips','Salasar Balaji, Khatu Shyam Ji, Golden Temple, Karni Mata — family darshan.','₹13','/ km'], hi:['तीर्थ यात्रा','सालासर बालाजी, खाटू श्याम जी, स्वर्ण मंदिर, करणी माता — परिवार के साथ दर्शन।','₹13','/ किमी']}
+];
+const routes = {
+  city:[['Jaipur','जयपुर',480,'8h 30m'],['Delhi','दिल्ली',430,'7h 30m'],['Chandigarh','चंडीगढ़',330,'6h'],['Amritsar','अमृतसर',270,'5h'],['Bikaner','बीकानेर',250,'4h 30m'],['Bathinda','बठिंडा',145,'2h 45m']],
+  dham:[['Salasar Balaji','सालासर बालाजी',320,'6h'],['Khatu Shyam Ji','खाटू श्याम जी',400,'7h 30m'],['Golden Temple, Amritsar','स्वर्ण मंदिर, अमृतसर',270,'5h'],['Karni Mata, Deshnok','करणी माता, देशनोक',280,'5h'],['Gogamedi','गोगामेड़ी',190,'3h 30m'],['Ramdevra','रामदेवरा',430,'8h']],
+  near:[['Hanumangarh','हनुमानगढ़',70,'1h 20m'],['Suratgarh','सूरतगढ़',70,'1h 15m'],['Abohar','अबोहर',50,'1h'],['Padampur','पदमपुर',35,'45m'],['Raisinghnagar','रायसिंहनगर',75,'1h 30m'],['Anupgarh','अनूपगढ़',110,'2h']]
+};
+const vs = [
+  ['Big booking apps','बड़ी बुकिंग ऐप्स','Abhi Airlines','अभी एयरलाइन्स'],
+  ['Your trip goes to an unknown partner','सफ़र किसी अनजान पार्टनर को','You know the exact car and driver','गाड़ी और ड्राइवर पहले से पता'],
+  ['Call centre in another city','दूसरे शहर का कॉल सेंटर','Talk directly to the owner','सीधे मालिक से बात'],
+  ['"Similar car" — could be anything','"मिलती-जुलती गाड़ी" — कुछ भी आ सकती है','Real photos of the real car','असली गाड़ी की असली फ़ोटो'],
+  ['Extra charges show up later','बाद में अलग चार्ज','One fare, agreed before the trip','एक किराया, सफ़र से पहले तय'],
+  ['Driver new to local roads','ड्राइवर को लोकल रास्ते नहीं पता','Born here, knows every village road','यहीं का, हर गाँव का रास्ता जानता है']
+];
+const faqs = [
+  ['Is this a legal, registered taxi?','क्या यह क़ानूनी टैक्सी है?','Yes. The Ertiga carries a yellow commercial number plate (RJ13 TA 3239), the registration required for paid passenger travel in India.','हाँ। अर्टिगा पर पीली कमर्शियल नंबर प्लेट (RJ13 TA 3239) है, जो सवारी ले जाने के लिए ज़रूरी रजिस्ट्रेशन है।'],
+  ['Are tolls and parking included?','क्या टोल और पार्किंग शामिल हैं?','Abhi tells you the full amount — fare, tolls, state tax and parking — on the call before you confirm. No surprises at the end.','बुकिंग पक्की करने से पहले अभी जी पूरा हिसाब बताएँगे — किराया, टोल, स्टेट टैक्स और पार्किंग। बाद में कोई सरप्राइज़ नहीं।'],
+  ['Can I book for today?','क्या आज के लिए बुक कर सकते हैं?','Yes, if the car is free. WhatsApp or call and you will know in minutes. For weddings and long trips, book a few days early.','हाँ, अगर गाड़ी ख़ाली है। WhatsApp या कॉल करें, कुछ मिनट में पता चल जाएगा। शादी और लंबे सफ़र के लिए कुछ दिन पहले बुक करें।'],
+  ['How do I pay?','पेमेंट कैसे करें?','Cash or UPI to the owner. For long trips a small advance may be asked to hold the date.','कैश या UPI से सीधे मालिक को। लंबे सफ़र के लिए तारीख़ पक्की करने को थोड़ा एडवांस लिया जा सकता है।'],
+  ['Is it safe for women and elders travelling alone?','क्या महिलाओं और बुज़ुर्गों के लिए सुरक्षित है?','You get the driver\'s name and number before pickup, and you can share your live location with family. The owner is one call away throughout the trip.','पिकअप से पहले ड्राइवर का नाम और नंबर मिलता है, और आप परिवार के साथ लाइव लोकेशन शेयर कर सकते हैं। पूरे सफ़र में मालिक एक कॉल पर।'],
+  ['Why "Airlines" if it is a car?','गाड़ी है तो "एयरलाइन्स" क्यों?','Because we treat every road trip like a flight: on time, comfortable, and you know exactly what you are getting. We are a road travel service and do not operate flights.','क्योंकि हम हर सफ़र को फ़्लाइट जैसा मानते हैं: समय पर, आरामदायक और पूरी जानकारी के साथ। हम सड़क यात्रा सेवा हैं, उड़ानें नहीं चलाते।']
+];
+const areas = [['Sri Ganganagar','श्री गंगानगर'],['Hanumangarh','हनुमानगढ़'],['Suratgarh','सूरतगढ़'],['Padampur','पदमपुर'],['Raisinghnagar','रायसिंहनगर'],['Sadulshahar','सादुलशहर'],['Karanpur','करणपुर'],['Anupgarh','अनूपगढ़'],['Sangaria','संगरिया'],['Pilibanga','पीलीबंगा'],['Abohar','अबोहर']];
+const icon = p => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + p + '</svg>';
+const yes = icon('<path d="M20 6 9 17l-5-5"/>').replace('<svg','<svg class="yes"');
+const no = icon('<path d="M18 6 6 18M6 6l12 12"/>').replace('<svg','<svg class="no"');
+
+/* --- photo viewer --- */
+const angBox = $('angles');
+let cur = 0;
+function show(i){
+  cur = (i + angles.length) % angles.length;
+  $('v-img').src = 'assets/img/car-' + angles[cur].img + '.webp';
+  $('v-cap').textContent = T(angles[cur].en, angles[cur].hi);
+  angBox.querySelectorAll('button').forEach((b,k) => b.setAttribute('aria-pressed', k === cur));
+}
+function renderAngles(){
+  angBox.innerHTML = angles.map((a,i) => '<button type="button" data-i="' + i + '" aria-pressed="' + (i===cur) + '" aria-label="' + T(a.en,a.hi) + '"><img src="assets/img/car-' + a.img + '-sm.webp" alt="" loading="lazy"></button>').join('');
+  $('v-cap').textContent = T(angles[cur].en, angles[cur].hi);
+}
+angBox.addEventListener('click', e => { const b = e.target.closest('button'); if(b) show(+b.dataset.i); });
+
+/* --- lightbox --- */
+const lb = $('lb');
+$('viewer').addEventListener('click', () => { $('lb-img').src = $('v-img').src; lb.showModal(); });
+$('lb-x').addEventListener('click', () => lb.close());
+lb.addEventListener('click', e => { if(e.target === lb) lb.close(); });
+
+/* --- routes --- */
+let tab = 'city';
+function renderRoutes(){
+  const list = routes[tab], max = Math.max(...list.map(r => r[2]));
+  $('rlist').innerHTML = list.map(r => {
+    const fare = Math.round(Math.max(r[2]*2, 250) * RATE / 100) * 100;
+    const msg = 'Hi Abhi, I need the Ertiga from Sri Ganganagar to ' + r[0] + '. Please share the fare.';
+    return '<a class="route" href="' + wa(msg) + '" target="_blank" rel="noopener"><h3>' + T(r[0], r[1]) + '</h3><div class="meta">~' + r[2] + ' ' + T('km','किमी') + ' · ' + r[3] + '</div><div class="fare">₹' + fare.toLocaleString('en-IN') + '<small>' + T('est. round trip','अनुमानित आना-जाना') + '</small></div><div class="bar"><i style="width:' + Math.max(8, r[2]/max*100) + '%"></i></div></a>';
+  }).join('');
+}
+['city','dham','near'].forEach(k => $('t-' + k).addEventListener('click', () => {
+  tab = k; ['city','dham','near'].forEach(j => $('t-' + j).setAttribute('aria-pressed', j === k)); renderRoutes();
+}));
+
+/* --- static lists --- */
+function renderLists(){
+  $('svc').innerHTML = services.map(s => { const d = hi ? s.hi : s.en; return '<div class="tile"><div class="ic">' + icon(s.ic) + '</div><h3>' + d[0] + '</h3><p>' + d[1] + '</p><div class="price">' + T('from','से शुरू') + ' <b>' + d[2] + '</b> ' + d[3] + '</div></div>'; }).join('');
+  $('vs').innerHTML = vs.map((r,i) => '<div class="vs-row"><div>' + (i ? no : '') + '<span>' + T(r[0],r[1]) + '</span></div><div>' + (i ? yes : '') + '<span>' + T(r[2],r[3]) + '</span></div></div>').join('');
+  $('faqs').innerHTML = faqs.map((f,i) => '<details' + (i ? '' : ' open') + '><summary>' + T(f[0],f[1]) + '</summary><p>' + T(f[2],f[3]) + '</p></details>').join('');
+  $('areas').innerHTML = areas.map(a => '<span>' + T(a[0],a[1]) + '</span>').join('');
+  renderAngles(); renderRoutes();
+}
+
+/* --- booking pass --- */
+const ids = ['name','phone','from','to','date','time','type','pax','note'];
+const val = k => $('b-' + k).value.trim();
+const IATA = {ganganagar:'GNR',hanumangarh:'HMH',delhi:'DEL',jaipur:'JAI',chandigarh:'IXC',amritsar:'ATQ',bikaner:'BKN',bathinda:'BUP',suratgarh:'SOG'};
+const code = s => IATA[s.toLowerCase().replace(/^(sri|shri)\s+/,'').trim()] || (s.replace(/^sri\s+|^shri\s+/i,'').replace(/[^a-z]/gi,'').slice(0,3).toUpperCase()) || '———';
+const fmtDate = s => { if(!s) return '—'; const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d).toLocaleDateString(hi ? 'hi-IN' : 'en-IN', {day:'numeric', month:'short'}); };
+function bookMsg(){
+  return ['*New booking — Abhi Airlines*','Name: ' + val('name'),'Phone: ' + val('phone'),'From: ' + val('from'),'To: ' + val('to'),'Date: ' + fmtDate(val('date')) + ' at ' + val('time'),'Trip: ' + val('type'),'Passengers: ' + val('pax'), val('note') ? 'Note: ' + val('note') : ''].filter(Boolean).join('\n');
+}
+function updatePass(){
+  $('p-n').textContent = val('name') || '—';
+  $('p-fc').textContent = code(val('from'));
+  $('p-f').textContent = val('from') || '—';
+  $('p-tc').textContent = val('to') ? code(val('to')) : '———';
+  $('p-t').textContent = val('to') || T('Where to?','कहाँ तक?');
+  $('p-d').textContent = fmtDate(val('date'));
+  $('p-tm').textContent = val('time') || '—';
+  $('p-x').textContent = val('pax');
+  const sel = $('b-type'); $('p-ty').textContent = sel.options[sel.selectedIndex].textContent;
+  $('b-send').href = wa(bookMsg());
+}
+$('bf').addEventListener('input', updatePass);
+$('bf').addEventListener('change', updatePass);
+$('bf').addEventListener('submit', e => e.preventDefault());
+$('b-send').addEventListener('click', e => {
+  const miss = [];
+  if(!val('name')) miss.push(T('name','नाम'));
+  if(!/^\d{10}$/.test(val('phone').replace(/\D/g,'').slice(-10)) ) miss.push(T('10-digit mobile','10 अंक का मोबाइल'));
+  if(!val('to')) miss.push(T('destination','कहाँ तक'));
+  if(!val('date')) miss.push(T('date','तारीख़'));
+  if(miss.length){ e.preventDefault(); $('b-err').textContent = T('Please add: ','कृपया भरें: ') + miss.join(', '); return; }
+  $('b-err').textContent = T('Opening WhatsApp… press send there to reach Abhi.','WhatsApp खुल रहा है… वहाँ भेजें दबाएँ।');
+});
+const td = new Date();
+const pad = n => String(n).padStart(2,'0');
+$('b-date').min = td.getFullYear() + '-' + pad(td.getMonth()+1) + '-' + pad(td.getDate());
+
+/* --- quick WhatsApp links --- */
+const hello = () => T('Hi Abhi, I want to book the Ertiga. ','नमस्ते अभी जी, मुझे अर्टिगा बुक करनी है। ');
+function links(){
+  ['wa-hero','wa-bar','wa-foot'].forEach(i => $(i).href = wa(hello()));
+  $('wa-review').href = wa(T('Hi Abhi, my review of the trip: ','नमस्ते अभी जी, सफ़र के बारे में मेरा रिव्यू: '));
+}
+
+/* --- mobile menu --- */
+const mb = $('menu-btn'), mn = $('mnav');
+const setMenu = o => { mn.hidden = !o; mb.setAttribute('aria-expanded', o); mb.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); };
+mb.addEventListener('click', () => setMenu(mn.hidden));
+mn.addEventListener('click', e => { if(e.target.closest('a')) setMenu(false); });
+addEventListener('keydown', e => { if(e.key === 'Escape') setMenu(false); });
+
+/* --- language --- */
+function setLang(h){
+  hi = h;
+  document.documentElement.lang = h ? 'hi' : 'en';
+  document.documentElement.classList.toggle('hi-on', h);
+  $('l-en').setAttribute('aria-pressed', !h); $('l-hi').setAttribute('aria-pressed', h);
+  document.querySelectorAll('[data-hi]').forEach(el => {
+    if(el.dataset.en === undefined) el.dataset.en = el.innerHTML;
+    el.innerHTML = h ? el.dataset.hi : el.dataset.en;
+  });
+  document.querySelectorAll('[data-hi-ph]').forEach(el => {
+    if(el.dataset.enPh === undefined) el.dataset.enPh = el.placeholder;
+    el.placeholder = h ? el.dataset.hiPh : el.dataset.enPh;
+  });
+  renderLists(); links(); updatePass();
+  try { localStorage.setItem('aa-lang', h ? 'hi' : 'en'); } catch(e) {}
+}
+$('l-en').addEventListener('click', () => setLang(false));
+$('l-hi').addEventListener('click', () => setLang(true));
+
+let saved = null; try { saved = localStorage.getItem('aa-lang'); } catch(e) {}
+setLang(saved === 'hi');
+show(0);
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
